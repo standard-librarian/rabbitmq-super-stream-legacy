@@ -1,0 +1,7 @@
+/vendor/
+dist/
+/.phpunit.cache/
+/go/bin/
+/docker/.data/
+/tmp/
+*.log

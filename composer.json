@@ -1,0 +1,50 @@
+{
+    "name": "stream-lib/rabbitmq-super-stream-legacy",
+    "description": "PHP 5.6-compatible client for publishing to RabbitMQ Super Streams via an internal Go helper.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php",
+        "php56",
+        "rabbitmq",
+        "super-stream",
+        "streams",
+        "messaging"
+    ],
+    "homepage": "https://github.com/standard-librarian/rabbitmq-super-stream-legacy",
+    "authors": [
+        {
+            "name": "stream-lib",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/standard-librarian/rabbitmq-super-stream-legacy/issues",
+        "source": "https://github.com/standard-librarian/rabbitmq-super-stream-legacy"
+    },
+    "require": {
+        "php": ">=5.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^5.7 || ^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "StreamLib\\RabbitMqSuperStream\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "StreamLib\\RabbitMqSuperStream\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": [
+            "@test:unit"
+        ],
+        "test:unit": "phpunit --testsuite unit",
+        "test:integration": "phpunit --testsuite integration"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
